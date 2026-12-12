@@ -4,7 +4,7 @@
 
 Everything here runs on **synthetic data**. No company data, numbers, names or internal details are included.
 
-![Amazon PPC account dashboard on synthetic data](assets/dashboard.png)
+![Amazon PPC account dashboard on synthetic data](assets/dashboard.svg)
 
 ## The idea: a campaign only makes sense next to the whole account
 
@@ -35,7 +35,7 @@ The synthetic data has a story built in: Sponsored Brands budget is scaled up in
 pip install -r requirements.txt
 python generate_data.py        # writes data/daily_ads.csv and data/daily_account.csv
 streamlit run app.py           # interactive dashboard with date and ad-type filters
-python render_dashboard.py     # optional: re-renders assets/dashboard.png
+python render_dashboard.py     # optional: re-renders assets/dashboard.svg
 ```
 
 | File | Purpose |
