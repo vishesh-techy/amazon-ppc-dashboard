@@ -29,7 +29,7 @@ So I put both side by side, and added a small "What this means" panel that says 
 | By ad type | Spend, sales, CTR, CPC, CVR, ACoS and ROAS for SP, SB and SD |
 | What this means | Rule-based notes, e.g. *"SB spend is up 62% and its ACoS rose, but account TACoS held steady"*, and budget pacing (*"budget runs out on Dec 29"*) |
 
-I built one situation into the fake data on purpose. In mid-November the Sponsored Brands budget goes up. SB's ACoS rises, but organic sales grow and account TACoS stays flat. Look only at the campaign report and SB got worse. Look at the account and it's fine. That's exactly the case I wanted the dashboard to catch.
+I built one situation into the fake data on purpose. In mid-November the Sponsored Brands budget goes up. SB's ACoS rises, but organic sales grow and account TACoS stays flat. If you only look at the campaign report, SB got worse. Look at the account and it's fine. That's exactly the case I wanted the dashboard to catch.
 
 ## Run it
 
@@ -77,6 +77,6 @@ I kept my notes from before the build: how accounts are structured, targeting ty
 
 ---
 
-All data here is synthetic. It's a personal learning project built on public information and general Amazon PPC concepts, with no confidential information from any employer.
+All the data here is synthetic. This is a personal learning project built on public information and general Amazon PPC concepts, there's no confidential information from any employer in it.
 
 Vishesh Gyanchandani · [LinkedIn](https://www.linkedin.com/in/vishesh-gyanchandanii) · vigyan86@gmail.com
